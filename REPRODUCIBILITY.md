@@ -16,4 +16,4 @@ Review [source data](DATA_SOURCES.md). Generated JSON, figures and any trial CSV
 python -m http.server 8000 --bind 127.0.0.1 --directory frontend
 ```
 
-A standalone release repository can publish the `frontend/` folder with the included manual Pages workflow. Once release is approved, create the public repository, upload only cleared files, select GitHub Actions as the Pages source, and run the workflow. Verify the resulting URL, the CSV control, and at least one mobile view. Keep raw inputs and any personal information outside the published artifact.
+The [public repository](https://github.com/ather-advik/seismoscope) deploys the `frontend/` folder through its manual GitHub Pages workflow. The [live workbench](https://ather-advik.github.io/seismoscope/) returned HTTP 200 after deployment. Raw inputs and personal information stay outside the published site. Recheck exported data and mobile behavior when changing results.
