@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>SeismoScope · Research poster</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.45 'Segoe UI',sans-serif;color:#182936;background:#edf3f4;margin:0}
+article{max-width:1200px;margin:auto;background:#fff;padding:clamp(18px,4vw,54px)}
+header{border-top:10px solid #0f6671;border-bottom:1px solid #adc5cb;padding:14px 0}
+h1{font:4rem/1 Georgia,serif;margin:0 .02em;letter-spacing:-.06em}h2{color:#184b57}
+p{margin:.5em 0}figure{margin:24px 0}img{width:100%;display:block}figcaption,footer{font-size:.85em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+@page{size:A3 landscape;margin:15mm}@media print{article{padding:0}section,figure{break-inside:avoid}}
+</style></head><body><article>
+<header><p>AstraForge Labs · Geophysics</p><h1>SeismoScope</h1><p>Which window detector recovers artificial pulses on held-out background segments from an authentic broadband seismic trace?</p></header>
+<div class="grid"><section><h2>Experiment</h2><p>Split nonoverlapping 35-second background windows before the known event into 10 training, six calibration and seven test groups. Test 1.5, 3 and 6 times a filtered-background amplitude scale. Compare maximum STA/LTA with logistic classification and tune both on calibration nulls. For the historical trace, apply three offline bandpasses and mark approximate TauP ak135 phase arrival times.</p></section>
+<section><h2>Results</h2><p>At peak scale 3, STA/LTA recovered 1/7 with zero null alarms, versus logistic 7/7 with one null alarm. Modeled P and S arrivals were about 1566 and 2156 seconds after segment start. Those times are model predictions.</p></section></div>
+<figure><img src="../figures/maule-waveform.png" alt="Measured experimental comparisons"><figcaption>Results from the experiment described above.</figcaption></figure>
+<section><h2>Limitations</h2><p>The noise windows share a station and date. Synthetic pulses are stylized and may be unrealistically easy. Evaluation covers seven independent source segments per condition, and no independently picked real arrival set was evaluated. Offline zero-phase filtering uses future samples. The demonstration is for retrospective analysis.</p></section>
+<footer>AstraForge Labs · <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us2010tfan">Primary data source</a></footer>
+</article></body></html>
